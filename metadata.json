@@ -1,0 +1,6 @@
+{
+  "name": "HAYGOLD Coffee Beans",
+  "description": "Experience the art of coffee with HAYGOLD. 100% Arabica Medium Roast Whole Coffee Beans, available in 200g, 500g, 1kg, and custom bulk packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
